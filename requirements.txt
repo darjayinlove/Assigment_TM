@@ -1,7 +1,5 @@
 streamlit
 tensorflow-cpu
+numpy<2.0.0
 pandas
-numpy
 scikit-learn
-matplotlib
-seaborn
